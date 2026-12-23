@@ -2,7 +2,9 @@
 
 I built a web server using only Python sockets, ran it on a second-hand laptop, and put it on the internet at my own subdomain. The goal is to understand how hosting works by building each part myself.
 
-<img src="v1/screenshots/14-phone-subdomain.png" alt="My page opened on a phone over 5G" width="300">
+**[Read v1 →](v1/README.md)**
+
+<a href="v1/README.md"><img src="v1/screenshots/14-phone-subdomain.png" alt="My page opened on a phone over 5G" width="300"></a>
 
 *A phone on 5G opening a page served by the laptop in my home.*
 
@@ -10,9 +12,9 @@ I built a web server using only Python sockets, ran it on a second-hand laptop, 
 
 | Version | How visitors reach the server | Status |
 |---|---|---|
-| [v1](v1/README.md) | Port forwarding on my home router, plus a DNS record | Done |
-| v2 | A tunnel I write myself, with a second laptop as the relay | Planned |
-| v3 | A commercial tunnel, to compare with mine | Planned |
+| [v1: hosted from home](v1/README.md) | Port forwarding on my home router, plus a DNS record | Done |
+| v2: my own tunnel | A tunnel I write myself, with a second laptop as the relay | Planned |
+| v3: commercial tunnel | A commercial tunnel, to compare with mine | Planned |
 
 Each version has its own code, explanation and screenshots.
 
