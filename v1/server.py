@@ -1,0 +1,47 @@
+import socket
+from pathlib import Path
+
+PAGES = Path(__file__).parent / "pages"
+
+routes = {
+    "/": "index.html",
+}
+
+server = socket.socket()
+server.bind(("0.0.0.0", 8000))
+server.listen()
+server.settimeout(1)
+print("Listening on port 8000")
+
+while True:
+    try:
+        conn, addr = server.accept()
+    except TimeoutError:
+        continue
+
+    with conn:
+        try:
+            conn.settimeout(2)
+            request = conn.recv(4096).decode(errors="replace")
+            parts = request.split()
+            if len(parts) < 2:
+                continue
+            path = parts[1].split("?")[0]
+
+            if path in routes:
+                status, filename = "200 OK", routes[path]
+            else:
+                status, filename = "404 Not Found", "404.html"
+
+            body = (PAGES / filename).read_bytes()
+            headers = (
+                f"HTTP/1.1 {status}\r\n"
+                "Content-Type: text/html; charset=utf-8\r\n"
+                f"Content-Length: {len(body)}\r\n"
+                "Connection: close\r\n"
+                "\r\n"
+            )
+            conn.sendall(headers.encode() + body)
+            print(addr[0], path, status)
+        except OSError as e:
+            print("Skipped:", e)

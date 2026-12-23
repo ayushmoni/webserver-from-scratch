@@ -1,0 +1,32 @@
+# Web server from scratch
+
+I built a web server using only Python sockets, ran it on a second-hand laptop, and put it on the internet at my own subdomain. The goal is to understand how hosting works by building each part myself.
+
+<img src="v1/screenshots/14-phone-subdomain.png" alt="My page opened on a phone over 5G" width="300">
+
+*A phone on 5G opening a page served by the laptop in my home.*
+
+## Versions
+
+| Version | How visitors reach the server | Status |
+|---|---|---|
+| [v1](v1/README.md) | Port forwarding on my home router, plus a DNS record | Done |
+| v2 | A tunnel I write myself, with a second laptop as the relay | Planned |
+| v3 | A commercial tunnel, to compare with mine | Planned |
+
+Each version has its own code, explanation and screenshots.
+
+## Run v1
+
+Needs Python 3.10 or newer. Nothing else to install.
+
+```
+cd v1
+python server.py
+```
+
+Then open `http://127.0.0.1:8000`.
+
+This is a learning project. It has no HTTPS and handles one visitor at a time, so don't use it for a real site.
+
+The public demo is offline now.
