@@ -4,7 +4,7 @@ A web server written from scratch in Python with sockets, running on a second-ha
 
 No Flask, no nginx, no hosting company.
 
-> The public demo is offline now. IP addresses that identify my home are covered in the screenshots.
+> IP addresses that identify my home are covered in the screenshots.
 
 ## 1. What I used
 

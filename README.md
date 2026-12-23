@@ -28,5 +28,3 @@ python server.py
 Then open `http://127.0.0.1:8000`.
 
 This is a learning project. It has no HTTPS and handles one visitor at a time, so don't use it for a real site.
-
-The public demo is offline now.
