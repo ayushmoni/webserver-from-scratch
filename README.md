@@ -1,8 +1,8 @@
 # Web server from scratch
 
-I built a web server using only Python sockets, ran it on a second-hand laptop, and put it on the internet at my own subdomain. The goal is to understand how hosting works by building each part myself.
+I built a web server using only Python sockets, ran it on my own laptop, and put it on the internet at my own subdomain. The goal is to understand how hosting works by building each part myself.
 
-**[Read v1 →](v1/README.md)**
+**[Read v1](v1/README.md)**
 
 <a href="v1/README.md"><img src="v1/screenshots/14-phone-subdomain.png" alt="My page opened on a phone over 5G" width="300"></a>
 

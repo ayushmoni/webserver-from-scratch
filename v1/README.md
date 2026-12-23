@@ -1,6 +1,6 @@
 # v1: My own web server, hosted from home
 
-A web server written from scratch in Python with sockets, running on a second-hand laptop. It is reachable first on the laptop, then on my home network, then from the internet, and finally through my own subdomain.
+A web server written from scratch in Python with sockets, running on my own laptop. It is reachable first on the laptop, then on my home network, then from the internet, and finally through my own subdomain.
 
 No Flask, no nginx, no hosting company.
 
