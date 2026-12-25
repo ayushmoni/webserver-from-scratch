@@ -2,7 +2,7 @@
 
 I built a web server using only Python sockets, ran it on my own laptop, and put it on the internet at my own subdomain. The goal is to understand how hosting works by building each part myself.
 
-**[Read v1](v1/README.md)**
+**[Read v1](v1/README.md)** | **[Read v2](v2/README.md)**
 
 <a href="v1/README.md"><img src="v1/screenshots/14-phone-subdomain.png" alt="My page opened on a phone over 5G" width="300"></a>
 
@@ -13,7 +13,7 @@ I built a web server using only Python sockets, ran it on my own laptop, and put
 | Version | How visitors reach the server | Status |
 |---|---|---|
 | [v1: hosted from home](v1/README.md) | Port forwarding on my home router, plus a DNS record | Done |
-| v2: my own tunnel | A tunnel I write myself, with a second laptop as the relay | Planned |
+| [v2: my own tunnel](v2/README.md) | A tunnel I wrote myself, with a second laptop as the relay | Done |
 | v3: commercial tunnel | A commercial tunnel, to compare with mine | Planned |
 
 Each version has its own code, explanation and screenshots.
@@ -29,4 +29,6 @@ python server.py
 
 Then open `http://127.0.0.1:8000`.
 
-This is a learning project. It has no HTTPS and handles one visitor at a time, so don't use it for a real site.
+The steps for v2 are in [its guide](v2/README.md).
+
+This is a learning project. It has no HTTPS, so don't use it for a real site.
